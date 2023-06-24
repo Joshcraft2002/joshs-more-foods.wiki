@@ -1,4 +1,4 @@
-# ![Pies Banner](https://github.com/Joshcraft2002/joshs-more-foods/blob/main/media/piesbanner.png)
+![Pies Banner](https://github.com/Joshcraft2002/joshs-more-foods/blob/main/media/piesbanner.png)
 
 **Apple Pie:** 1x Apple, 1x Egg, 1x Sugar
 
