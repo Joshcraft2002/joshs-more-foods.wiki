@@ -1,4 +1,4 @@
-# ![Breads Banner](https://github.com/Joshcraft2002/joshs-more-foods/blob/main/media/breadsbanner.png)
+![Breads Banner](https://github.com/Joshcraft2002/joshs-more-foods/blob/main/media/breadsbanner.png)
 
 These bread variants can be used in place of the normal Minecraft bread in any other recipe.
 
