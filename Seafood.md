@@ -1,4 +1,4 @@
-# ![Seafood Banner](https://github.com/Joshcraft2002/joshs-more-foods/blob/main/media/seafoodbanner.png)
+![Seafood Banner](https://github.com/Joshcraft2002/joshs-more-foods/blob/main/media/seafoodbanner.png)
 
 **Sushi (x4):** 1x Raw Salmon/Cod/Tropical Fish, 1x Dried Kelp
 
