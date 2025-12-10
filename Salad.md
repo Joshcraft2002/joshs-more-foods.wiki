@@ -19,3 +19,8 @@ Any type of Leaves can be used in these recipes.
 | :--: |
 | <img src="https://github.com/Joshcraft2002/joshs-more-foods/blob/main/src/assets/jmmf/textures/cookbook/vegetable_salad.png" width="256"> |
 | *Any vegetable can be used* |
+
+| Fleshy Salad |
+| :--: |
+| <img src="https://github.com/Joshcraft2002/joshs-more-foods/blob/main/src/assets/jmmf/textures/cookbook/fleshy_salad.png" width="256"> |
+| *why* |
