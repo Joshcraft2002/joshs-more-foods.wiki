@@ -1,6 +1,14 @@
-![Breads Banner](https://github.com/Joshcraft2002/joshs-more-foods/blob/main/media/breadsbanner.png)
+These breads can be used in place of normal bread in any recipe.
 
-These bread variants can be used in place of the normal Minecraft bread in any other recipe.
+---
 
-![Recipes](https://github.com/Joshcraft2002/joshs-more-foods/blob/main/media/breads.png)
-<br>_(in order from top to bottom: Beetroot Bread, Carrot Bread, Potato Bread)_
+#### Beetroot Bread
+<img src="https://github.com/Joshcraft2002/joshs-more-foods/blob/main/src/assets/jmmf/textures/cookbook/beetroot_bread.png" width="256">
+
+#### Potato Bread
+<img src="https://github.com/Joshcraft2002/joshs-more-foods/blob/main/src/assets/jmmf/textures/cookbook/potato_bread.png" width="256">
+
+#### Potato Bread
+<img src="https://github.com/Joshcraft2002/joshs-more-foods/blob/main/src/assets/jmmf/textures/cookbook/potato_bread.png" width="256">
+#### Potato Bread
+<img src="https://github.com/Joshcraft2002/joshs-more-foods/blob/main/src/assets/jmmf/textures/cookbook/potato_bread.png" width="256">
