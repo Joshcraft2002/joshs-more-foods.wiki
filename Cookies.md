@@ -1,4 +1,13 @@
 ![Cookies Banner](https://github.com/Joshcraft2002/joshs-more-foods/blob/main/media/cookiesbanner.png)
 
-![Recipe](https://github.com/Joshcraft2002/joshs-more-foods/blob/main/media/cookies.png)
-<br>_(in order from top to bottom: Honey Cookie, Sweet Berry Cookie, Sugar Cookie)_
+**Honey Cookie**
+
+<img src="https://github.com/Joshcraft2002/joshs-more-foods/blob/main/src/assets/jmmf/textures/cookbook/honey_cookie.png" width="256">
+
+**Sugar Cookie**
+
+<img src="https://github.com/Joshcraft2002/joshs-more-foods/blob/main/src/assets/jmmf/textures/cookbook/sugar_cookie.png" width="256">
+
+**Sweet Berry Cookie**
+
+<img src="https://github.com/Joshcraft2002/joshs-more-foods/blob/main/src/assets/jmmf/textures/cookbook/sweet_berry_cookie.png" width="256">
