@@ -4,7 +4,7 @@
   - [Rice](https://github.com/Joshcraft2002/joshs-more-foods/wiki/Rice)
   - [Tea](https://github.com/Joshcraft2002/joshs-more-foods/wiki/Tea)
   - [Bread](https://github.com/Joshcraft2002/joshs-more-foods/wiki/Bread)
-   - [Cookies](https://github.com/Joshcraft2002/joshs-more-foods/wiki/Cookies)
+  - [Cookies](https://github.com/Joshcraft2002/joshs-more-foods/wiki/Cookies)
   - [Pies](https://github.com/Joshcraft2002/joshs-more-foods/wiki/Pies)
   - [Doughnuts](https://github.com/Joshcraft2002/joshs-more-foods/wiki/Doughnuts)
   - [Salad](https://github.com/Joshcraft2002/joshs-more-foods/wiki/Salad)
