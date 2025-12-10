@@ -1,5 +1,5 @@
 [Cookbook](https://github.com/Joshcraft2002/joshs-more-foods/wiki/Cookbook)
-- [Cooking Station](https://github.com/Joshcraft2002/joshs-more-foods/wiki/Cooking_Station)
+- [Cooking Station](https://github.com/Joshcraft2002/joshs-more-foods/wiki/Cooking-Station)
 - [Knives](https://github.com/Joshcraft2002/joshs-more-foods/wiki/Knives)
 - [Rice](https://github.com/Joshcraft2002/joshs-more-foods/wiki/Rice)
 - [Tea](https://github.com/Joshcraft2002/joshs-more-foods/wiki/Tea)
@@ -9,7 +9,7 @@
 - [Doughnuts](https://github.com/Joshcraft2002/joshs-more-foods/wiki/Doughnuts)
 - [Salad](https://github.com/Joshcraft2002/joshs-more-foods/wiki/Salad)
 - [Soups](https://github.com/Joshcraft2002/joshs-more-foods/wiki/Soups)
-- [Ice Cream](https://github.com/Joshcraft2002/joshs-more-foods/wiki/Ice_Cream)
+- [Ice Cream](https://github.com/Joshcraft2002/joshs-more-foods/wiki/Ice-Cream)
 - [Other](https://github.com/Joshcraft2002/joshs-more-foods/wiki/Other)
 
-[Book of Nutrition](https://github.com/Joshcraft2002/joshs-more-foods/wiki/Book_of_Nutrition)
+[Book of Nutrition](https://github.com/Joshcraft2002/joshs-more-foods/wiki/Book-of-Nutrition)
